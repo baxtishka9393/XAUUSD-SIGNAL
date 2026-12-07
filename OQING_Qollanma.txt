@@ -1,0 +1,26 @@
+XAU/USD AI + Obsidian Brain v5.0 — Tezkor Qoʻllanma
+=====================================================
+
+1. ARXIVDAN CHIQARISH:
+   Ushbu ZIP faylni kompyuteringizdagi istalgan papkaga chiqarib oling.
+
+2. BIR BOSISHDA ISHGA TUSHIRISH (Windows):
+   - "Ishga_tushirish.bat" fayliga ikki marta bosing.
+   - U avtomatik Python virtual muhit (venv) yaratadi, flask va requests
+     kutubxonalarini oʻrnatadi, 24/7 fon tizimini ishga tushiradi va
+     brauzerda http://127.0.0.1:5000 manzilini ochadi.
+
+   (Yoki qoʻlda ishga tushirish uchun terminalda:)
+   pip install -r requirements.txt
+   python xauusd_obsidian_ai.py
+
+3. OBSIDIAN VA GEMINI AI NI ULASH:
+   - Ochilgan panelda pastki oʻng burchakdagi "Sozlamalar" boʻlimiga oʻting.
+   - Obsidian Vault papkangiz yoʻlini (masalan: C:\Users\Admin\Documents\ObsidianVault)
+     va Vault nomini kiriting.
+   - Gemini API kalitingizni va xohlasangiz Telegram Bot Token + Chat ID kiriting.
+   - "Sozlamalarni Saqlash" tugmasini bosing.
+
+4. BILDIRISHNOMALAR:
+   - Yuqoridagi yashil "Push/Ovoz" tugmasini bir marta bosing.
+   - "Test" tugmasi bilan ovoz va ilova ichidagi Toast xabarni tekshirib koʻring.
