@@ -1,0 +1,33 @@
+name: Build XAUUSD AI Windows EXE
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-exe:
+    runs-on: windows-latest
+    steps:
+      - name: Kodlarni yuklab olish
+        uses: actions/checkout@v4
+
+      - name: Python 3.11 oʻrnatish
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kutubxonalar va PyInstaller oʻrnatish
+        run: |
+          python -m pip install --upgrade pip
+          pip install flask requests pyinstaller
+
+      - name: XAUUSD_AI_Brain.exe faylini yigʻish
+        run: |
+          pyinstaller --onefile --name "XAUUSD_AI_Brain" xauusd_obsidian_ai.py
+
+      - name: Tayyor EXE faylni saqlash
+        uses: actions/upload-artifact@v4
+        with:
+          name: XAUUSD_AI_Brain_Windows
+          path: dist/XAUUSD_AI_Brain.exe
